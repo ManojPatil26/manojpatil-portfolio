@@ -1,16 +1,47 @@
-# Manoj Patil – Portfolio
+# Manoj Patil | Developer Portfolio
 
-Static site: HTML + CSS + vanilla JavaScript. No build step.
+Welcome to my personal developer portfolio!
 
-## Run
-Open `index.html` in a browser (or use VS Code "Live Server").
+I am a Computer Engineering graduate interested in Java Development and Backend Development. I enjoy building practical applications and improving my programming skills.
 
-## Customize
-1. Photo: add `assets/images/profile.jpg` (4:5 portrait works best). Until then a placeholder shows.
-2. Resume: add `assets/resume/Manoj_Patil_Resume.pdf`.
-3. Project images: replace the SVGs in `assets/images/` (agrorent, ourissue, hospital, eventinity) with screenshots; keep the same file names or edit `index.html`.
-4. Text, links and skill percentages: edit `index.html` (skill bars use `data-level`).
-5. Colors / fonts: change the variables at the top of `css/style.css`.
+## About Me
 
-## Deploy free
-Push to GitHub, then import the repo in Vercel or enable GitHub Pages.
+- Computer Engineering Graduate
+- Interested in Java Backend Development
+- Learning Spring Boot, Hibernate and REST APIs
+- Focused on building real-world projects
+
+## Technical Skills
+
+- **Languages:** Java, SQL, JavaScript
+- **Backend:** Spring Boot, Hibernate, JDBC, Servlets, JSP, REST APIs
+- **Frontend:** HTML, CSS, JavaScript
+- **Database:** MySQL, MongoDB
+- **Tools:** Git, GitHub, Maven, Eclipse
+
+## Projects
+
+### 1. OurIssue
+An issue management platform designed to help users report and manage local community problems.
+
+**Technologies:** Java, Spring Boot, SQL
+
+### 2. AgroRent
+A farm equipment rental management system.
+
+**Technologies:** Java, Spring Boot, MongoDB, JWT, HTML, CSS, JavaScript
+
+## Education
+
+**B.E. Computer Engineering**  
+SSBT's College of Engineering and Technology, Jalgaon  
+2022–2026
+
+## Connect With Me
+
+- GitHub: https://github.com/ManojPatil26
+- LinkedIn: https://www.linkedin.com/in/manojpatil2704/
+
+---
+
+Thanks for visiting my repository!
